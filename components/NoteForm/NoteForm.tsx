@@ -7,7 +7,7 @@ import { useMutation } from "@tanstack/react-query";
 import { createNote } from "@/lib/api";
 import { useRouter } from "next/navigation";
 import { NewNote } from "@/types/note";
-import { useNoteDraftStore } from "@/lib/stores/noteStore";
+import { useNoteDraftStore } from "@/lib/store/noteStore";
 
 // interface NoteFormProps {
 //   onClose: () => void;
