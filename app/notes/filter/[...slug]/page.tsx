@@ -5,10 +5,11 @@ import {
   QueryClient,
 } from "@tanstack/react-query";
 import NotesClient from "./Notes.client";
+import { Metadata } from "next";
 type Props = {
   params: { slug: string[] };
 };
-export async function generateMetadata({ params }: Props) {
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const slug = params.slug;
   const filter = slug[0] === "All" ? "All" : slug[0];
   return {
